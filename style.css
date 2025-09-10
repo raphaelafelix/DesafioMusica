@@ -1,0 +1,15 @@
+body{
+    background-color: lightpink;
+    color: white;
+}
+figcaption{
+    font-family:"Henny Penny", system-ui;
+    font-size:1em;
+}
+h1{
+    color:whitesmoke;
+    font-size: "Henny Penny", system-ui;
+}
+span{
+    color:cornflowerblue;
+}
